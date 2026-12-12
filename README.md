@@ -12,7 +12,7 @@ See the [Releases](../../releases) page for the latest build.
 
 | 版本 | 平台 | 文件 | 大小 |
 |---|---|---|---|
-| v0.1 (p0) | Windows x64 | `PROJECT_ALPHA_Demo_v0.1_Windows_p0.zip.part01` … `.part32` | 254.6 MB（32 个分卷） |
+| v0.1.1 (p0) | Windows x64 | `PROJECT_ALPHA_Demo_v0.1_Windows_p0.zip.part01` … `.part3` | 254.6 MB（3个分卷） |
 
 > 由于 GitHub 对单个文件有 100 MB 上限，254.6 MB 的压缩包按 8 MB 切片发布为 32 个分卷。
 > GitHub enforces a 100 MB per-file limit, so the 254.6 MB archive is published as 32 parts of 8 MB.
