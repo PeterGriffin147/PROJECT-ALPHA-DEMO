@@ -2,7 +2,7 @@
 
 **序章 · 衡星优等高级中学**　｜　3D 校园探索 × 回合制卡牌战斗　｜　原名 PROJECT ALPHA
 
-[**↓ 下载 Windows x64 试玩版 v0.7（372.13 MiB）**](https://github.com/PeterGriffin147/PROJECT-ALPHA-DEMO/releases/download/v0.7/PROJECT_ALPHA_Demo_v0.7_Windows_x64.zip)　·　[版本说明](https://github.com/PeterGriffin147/PROJECT-ALPHA-DEMO/releases/tag/v0.7)　·　[反馈问题](https://github.com/PeterGriffin147/PROJECT-ALPHA-DEMO/issues/new)
+[**↓ 下载 Windows x64 试玩版 v0.7（372.13 MiB）**](https://github.com/PeterGriffin147/PROJECT-ALPHA-DEMO/releases/download/v0.7/PROJECT_ALPHA_Demo_v0.7_Windows_x64.zip)　·　[下载与校验](https://github.com/PeterGriffin147/PROJECT-ALPHA-DEMO/releases/tag/v0.7)　·　[反馈问题](https://github.com/PeterGriffin147/PROJECT-ALPHA-DEMO/issues/new)
 
 > 没想到任务的最后一步，居然要回到自己的母校……
 
@@ -11,12 +11,6 @@
 | 三层电梯 | 精英战 · 碾压者 |
 | :---: | :---: |
 | [![教学楼三层东侧电梯与独立井道](screenshots/floor3.png)](screenshots/floor3.png) | [![九条朔夜迎战双形态精英碾压者](screenshots/crusher.png)](screenshots/crusher.png) |
-
-## v0.7 更新
-
-- 教学楼三层开放，东北教室增设独立电梯井。调查茶水间、寻找禁闭室钥匙，循着石板上的箭头打开密室。
-- 新增探索卡牌《水刃》、神器「磁铁」和精英机器人「碾压者」。它的两种形态分别拥有 200 点生命，累计损失 50 点生命后换形，换形当回合免疫后续伤害。
-- 重绘开场和天台终幕的双人特写。探索时按 M 查看目标，按 Esc 查看药水。战斗中悬停药水和神器图标可查看效果。
 
 ## 开始试玩
 
