@@ -4,9 +4,11 @@
 
 > 没想到任务的最后一步，居然要回到自己的母校……
 
-[**↓ 下载 Windows x64 试玩版 v0.7.2（383.73 MiB）**](https://github.com/PeterGriffin147/PROJECT-ALPHA-DEMO/releases/download/v0.7.2/PROJECT_ALPHA_Demo_v0.7.2_Windows_x64.zip)　·　[更新内容与校验](https://github.com/PeterGriffin147/PROJECT-ALPHA-DEMO/releases/tag/v0.7.2)　·　[反馈问题](https://github.com/PeterGriffin147/PROJECT-ALPHA-DEMO/issues/new)
+[**↓ 下载 Windows x64 试玩版 v0.7.3（286.46 MiB）**](https://github.com/PeterGriffin147/PROJECT-ALPHA-DEMO/releases/download/v0.7.3/PROJECT_ALPHA_Demo_v0.7.3_Windows_x64.zip)　·　[更新内容与校验](https://github.com/PeterGriffin147/PROJECT-ALPHA-DEMO/releases/tag/v0.7.3)　·　[反馈问题](https://github.com/PeterGriffin147/PROJECT-ALPHA-DEMO/issues/new)
 
 完整解压到新文件夹，双击 `第0志愿.exe` 开始试玩。请将 `第0志愿.pck` 保留在同一目录。
+
+v0.7.3 更新了校南门街道、朔夜的探索模型和序章过场。普通战斗与快速战斗均采用二维立绘。下方截图来自 v0.7.2。
 
 [![衡星优等高级中学正门与三层教学楼](screenshots/school.png)](screenshots/school.png)
 
