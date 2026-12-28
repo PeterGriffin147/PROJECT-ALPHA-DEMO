@@ -8,13 +8,25 @@
 
 完整解压到新文件夹，双击 `第0志愿.exe` 开始试玩。请将 `第0志愿.pck` 保留在同一目录。
 
-v0.7.3 更新了校南门街道、朔夜的探索模型和序章过场。普通战斗与快速战斗均采用二维立绘。下方截图来自 v0.7.2。
+v0.7.3 更新了校南门街道、朔夜的探索模型和序章过场。普通战斗与快速战斗均采用二维立绘。
 
-[![衡星优等高级中学正门与三层教学楼](screenshots/school.png)](screenshots/school.png)
+## v0.7.3 实机截图
 
-| 校园探索 · 三楼外廊 | 卡牌战斗 · 暴击演示 |
+[![九条朔夜在教学楼前一刀击中机械守卫，触发暴击](screenshots/critical.png)](screenshots/critical.png)
+
+*首图用测试属性演示暴击效果。点击图片可查看原图。*
+
+| 校南门 · 街道探索 | 序章 · 重返母校 |
 | :---: | :---: |
-| [![九条朔夜从三楼外廊俯瞰操场](screenshots/gallery.png)](screenshots/gallery.png) | [![九条朔夜暴击机械守卫](screenshots/critical.png)](screenshots/critical.png) |
+| [![朔夜站在校南门外的斑马线旁](screenshots/street.png)](screenshots/street.png) | [![朔夜回到母校时的开场独白](screenshots/arrival.png)](screenshots/arrival.png) |
+
+| 二楼 · 调查资料室 | 二楼 · 迎战双敌 |
+| :---: | :---: |
+| [![朔夜在资料室的书架旁寻找线索](screenshots/archive.png)](screenshots/archive.png) | [![朔夜在走廊里遭遇侦察无人机和机械守卫](screenshots/drone.png)](screenshots/drone.png) |
+
+**更多画面**　[教学楼全景](screenshots/school.png) · [三楼外廊](screenshots/gallery.png) · [走廊起火](screenshots/floor3.png) · [快速战斗](screenshots/battle.png) · [迎战碾压者](screenshots/crusher.png)
+
+## 操作指南
 
 **常用按键**　`WASD` 移动 · `Shift` 切换奔跑 · `E` 调查 · `M` 地图 · `Esc` 暂停与存档
 
