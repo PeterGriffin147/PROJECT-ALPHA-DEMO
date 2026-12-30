@@ -4,11 +4,11 @@
 
 > 没想到任务的最后一步，居然要回到自己的母校……
 
-[**↓ 下载 Windows x64 试玩版 v0.7.4（309.09 MiB）**](https://github.com/PeterGriffin147/PROJECT-ALPHA-DEMO/releases/download/v0.7.4/PROJECT_ALPHA_Demo_v0.7.4_Windows_x64.zip)　·　[更新内容与校验](https://github.com/PeterGriffin147/PROJECT-ALPHA-DEMO/releases/tag/v0.7.4)　·　[全部版本](https://github.com/PeterGriffin147/PROJECT-ALPHA-DEMO/releases)
+[**↓ 下载 Windows x64 试玩版 v0.8（314.78 MiB）**](https://github.com/PeterGriffin147/PROJECT-ALPHA-DEMO/releases/download/v0.8/PROJECT_ALPHA_Demo_v0.8_Windows_x64.zip)　·　[更新内容与校验](https://github.com/PeterGriffin147/PROJECT-ALPHA-DEMO/releases/tag/v0.8)　·　[全部版本](https://github.com/PeterGriffin147/PROJECT-ALPHA-DEMO/releases)
 
 完整解压到新文件夹，双击 `第0志愿.exe` 启动。请保留同目录的 `第0志愿.pck`，避免混用不同版本的文件。
 
-## v0.8 预览
+## v0.8 更新
 
 从午后的教室出发，跟随九条朔夜重返校园。主菜单、手牌、行动轴和战后奖励都换上了纸质界面。
 
